@@ -1,0 +1,9 @@
+opencv-python
+mtcnn
+numpy<1.24
+tensorflow
+matplotlib
+tf2onnx
+onnx
+scipy
+
